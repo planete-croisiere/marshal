@@ -1,6 +1,6 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<coverage generated="1797953628">
-  <project timestamp="1797953628">
+<coverage generated="1797953646">
+  <project timestamp="1797953646">
     <file name="/home/runner/work/marshal/marshal/src/Admin/Field/Editorjs.php">
       <class name="App\Admin\Field\Editorjs" namespace="global">
         <metrics complexity="1" methods="1" coveredmethods="1" conditionals="0" coveredconditionals="0" statements="6" coveredstatements="6" elements="7" coveredelements="7"/>
@@ -2447,8 +2447,8 @@
       <line num="18" type="stmt" count="1"/>
       <line num="25" type="stmt" count="12"/>
       <line num="26" type="stmt" count="6"/>
-      <line num="30" type="method" name="checkPostAuth" visibility="public" complexity="1" crap="1" count="7"/>
-      <line num="33" type="stmt" count="7"/>
+      <line num="30" type="method" name="checkPostAuth" visibility="public" complexity="1" crap="1" count="8"/>
+      <line num="33" type="stmt" count="8"/>
       <metrics loc="35" ncloc="30" classes="1" methods="2" coveredmethods="2" conditionals="0" coveredconditionals="0" statements="5" coveredstatements="5" elements="7" coveredelements="7"/>
     </file>
     <file name="/home/runner/work/marshal/marshal/src/Security/UserPassword.php">
